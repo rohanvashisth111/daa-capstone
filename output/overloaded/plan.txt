@@ -1,0 +1,22 @@
+==================================================================
+ COURIER PLAN
+==================================================================
+ Parcels: 70 total | 32 planned | 38 deferred | 0 rejected
+ Fleet sizing: FFD needs 2 vehicle(s) (lower bound 2); 2 dispatched
+ Knapsack selection: DP used, value 960 vs greedy 960
+ Total distance: 68.5 km (dispatch-order baseline 116.0 km, saving 41.0%)
+ On-time parcels: 32/32 | planning time 0.08s
+
+-- VAN-1  [nn_2opt]  18 parcels, 14 stops
+   load 98.3/100 kg (98%), 680/700 L (97%)
+   route 46.3 km (baseline 83.6), 149 min, late parcels: 0
+   DEPOT -> Block-35 -> Block-46 -> Block-55 -> Block-56 -> Block-77 -> Block-65 -> Block-74 -> Block-32 -> Block-31 -> Block-20 -> Block-22 -> Block-02 -> Block-23 -> Block-24 -> DEPOT
+   load order (first in = deepest): P042@Block-24, P046@Block-23, P055@Block-23, P022@Block-02, P052@Block-02, P014@Block-22, P053@Block-22, P059@Block-20, P063@Block-31, P049@Block-32, P044@Block-74, P054@Block-65, P038@Block-77, P045@Block-56, P005@Block-55, P004@Block-46, P001@Block-35, P040@Block-35
+
+-- VAN-2  [held_karp]  14 parcels, 10 stops
+   load 91.5/100 kg (92%), 624/700 L (89%)
+   route 22.2 km (baseline 32.4), 84 min, late parcels: 0
+   DEPOT -> Block-54 -> Block-52 -> Block-50 -> Block-51 -> Block-61 -> Block-70 -> Block-72 -> Block-62 -> Block-63 -> Block-73 -> DEPOT
+   load order (first in = deepest): P002@Block-73, P021@Block-73, P061@Block-63, P028@Block-63, P016@Block-62, P010@Block-72, P064@Block-70, P006@Block-70, P036@Block-61, P050@Block-51, P024@Block-50, P048@Block-52, P029@Block-54, P023@Block-54
+
+Deferred (next trip): P070, P015, P068, P039, P003, P012, P035, P013, P041, P031, P030, P057, P007, P026, P025, P058, P019, P027, P067, P065, P069, P066, P047, P037, P056, P020, P043, P018, P011, P008, P009, P033, P034, P032, P051, P017, P060, P062

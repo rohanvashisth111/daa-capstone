@@ -1,0 +1,457 @@
+{
+ "stats": {
+  "n_parcels": 40,
+  "n_delivered": 40,
+  "n_deferred": 0,
+  "n_rejected": 0,
+  "ffd_bins": 3,
+  "lower_bound": 3,
+  "vehicles_used": 3,
+  "knapsack_used": false,
+  "knapsack_value": 0.0,
+  "greedy_value": 0.0,
+  "total_km": 80.53999999999999,
+  "baseline_km": 187.84290000000001,
+  "saving_pct": 57.12374542769518,
+  "on_time": 40,
+  "makespan_min": 125.0156,
+  "plan_seconds": 0.03652965199995606
+ },
+ "vehicles": [
+  {
+   "id": "VAN-1",
+   "method": "mst_2opt",
+   "stops": [
+    35,
+    27,
+    28,
+    19,
+    12,
+    13,
+    4,
+    3,
+    10,
+    9,
+    17,
+    8,
+    24,
+    25,
+    34
+   ],
+   "road_path": [
+    36,
+    35,
+    27,
+    28,
+    27,
+    19,
+    11,
+    12,
+    13,
+    12,
+    4,
+    3,
+    2,
+    10,
+    9,
+    17,
+    16,
+    8,
+    16,
+    24,
+    25,
+    26,
+    34,
+    42,
+    43,
+    44,
+    36
+   ],
+   "distance_km": 32.508,
+   "baseline_km": 82.653,
+   "time_min": 125.0,
+   "load_kg": 97.5,
+   "load_litres": 611.7,
+   "late_parcels": [],
+   "arrivals_min": {
+    "35": 2.1,
+    "27": 8.1,
+    "28": 14.0,
+    "19": 23.4,
+    "12": 32.1,
+    "13": 38.5,
+    "4": 48.2,
+    "3": 54.5,
+    "10": 64.6,
+    "9": 70.1,
+    "17": 76.9,
+    "8": 85.9,
+    "24": 95.0,
+    "25": 101.1,
+    "34": 110.2
+   },
+   "load_sequence": [
+    {
+     "parcel": "P026",
+     "stop": 34,
+     "litres": 6.4
+    },
+    {
+     "parcel": "P024",
+     "stop": 25,
+     "litres": 39.4
+    },
+    {
+     "parcel": "P008",
+     "stop": 24,
+     "litres": 10.8
+    },
+    {
+     "parcel": "P031",
+     "stop": 8,
+     "litres": 46.7
+    },
+    {
+     "parcel": "P023",
+     "stop": 17,
+     "litres": 71.6
+    },
+    {
+     "parcel": "P019",
+     "stop": 9,
+     "litres": 30.3
+    },
+    {
+     "parcel": "P040",
+     "stop": 9,
+     "litres": 78.1
+    },
+    {
+     "parcel": "P004",
+     "stop": 10,
+     "litres": 62.7
+    },
+    {
+     "parcel": "P036",
+     "stop": 3,
+     "litres": 74.6
+    },
+    {
+     "parcel": "P006",
+     "stop": 4,
+     "litres": 27.8
+    },
+    {
+     "parcel": "P022",
+     "stop": 13,
+     "litres": 44.3
+    },
+    {
+     "parcel": "P001",
+     "stop": 12,
+     "litres": 45.4
+    },
+    {
+     "parcel": "P033",
+     "stop": 19,
+     "litres": 23.5
+    },
+    {
+     "parcel": "P034",
+     "stop": 28,
+     "litres": 8.9
+    },
+    {
+     "parcel": "P011",
+     "stop": 27,
+     "litres": 9.9
+    },
+    {
+     "parcel": "P020",
+     "stop": 35,
+     "litres": 31.3
+    }
+   ],
+   "parcels": [
+    "P026",
+    "P008",
+    "P024",
+    "P020",
+    "P031",
+    "P023",
+    "P040",
+    "P019",
+    "P011",
+    "P004",
+    "P033",
+    "P036",
+    "P034",
+    "P006",
+    "P001",
+    "P022"
+   ]
+  },
+  {
+   "id": "VAN-2",
+   "method": "held_karp",
+   "stops": [
+    29,
+    22,
+    15,
+    7,
+    23,
+    47,
+    55,
+    63,
+    62,
+    61,
+    45,
+    44
+   ],
+   "road_path": [
+    36,
+    28,
+    29,
+    30,
+    22,
+    14,
+    15,
+    7,
+    15,
+    23,
+    31,
+    39,
+    47,
+    55,
+    63,
+    62,
+    61,
+    53,
+    45,
+    44,
+    36
+   ],
+   "distance_km": 27.953,
+   "baseline_km": 77.37,
+   "time_min": 103.9,
+   "load_kg": 85.2,
+   "load_litres": 646.2,
+   "late_parcels": [],
+   "arrivals_min": {
+    "29": 6.7,
+    "22": 15.5,
+    "15": 24.6,
+    "7": 30.8,
+    "23": 40.0,
+    "47": 53.1,
+    "55": 59.6,
+    "63": 66.0,
+    "62": 74.1,
+    "61": 79.7,
+    "45": 89.1,
+    "44": 97.1
+   },
+   "load_sequence": [
+    {
+     "parcel": "P014",
+     "stop": 44,
+     "litres": 76.5
+    },
+    {
+     "parcel": "P038",
+     "stop": 45,
+     "litres": 50.3
+    },
+    {
+     "parcel": "P035",
+     "stop": 61,
+     "litres": 72.5
+    },
+    {
+     "parcel": "P037",
+     "stop": 62,
+     "litres": 61.0
+    },
+    {
+     "parcel": "P039",
+     "stop": 63,
+     "litres": 38.7
+    },
+    {
+     "parcel": "P013",
+     "stop": 55,
+     "litres": 28.3
+    },
+    {
+     "parcel": "P012",
+     "stop": 47,
+     "litres": 72.2
+    },
+    {
+     "parcel": "P010",
+     "stop": 23,
+     "litres": 47.3
+    },
+    {
+     "parcel": "P016",
+     "stop": 7,
+     "litres": 50.7
+    },
+    {
+     "parcel": "P029",
+     "stop": 7,
+     "litres": 38.6
+    },
+    {
+     "parcel": "P025",
+     "stop": 15,
+     "litres": 40.3
+    },
+    {
+     "parcel": "P015",
+     "stop": 22,
+     "litres": 57.7
+    },
+    {
+     "parcel": "P009",
+     "stop": 29,
+     "litres": 12.1
+    }
+   ],
+   "parcels": [
+    "P016",
+    "P029",
+    "P025",
+    "P015",
+    "P009",
+    "P010",
+    "P012",
+    "P038",
+    "P013",
+    "P039",
+    "P037",
+    "P035",
+    "P014"
+   ]
+  },
+  {
+   "id": "VAN-3",
+   "method": "nearest_neighbor",
+   "stops": [
+    44,
+    43,
+    51,
+    58,
+    48,
+    40,
+    33
+   ],
+   "road_path": [
+    36,
+    44,
+    43,
+    51,
+    50,
+    58,
+    50,
+    49,
+    48,
+    40,
+    41,
+    33,
+    41,
+    42,
+    43,
+    44,
+    36
+   ],
+   "distance_km": 20.079,
+   "baseline_km": 27.82,
+   "time_min": 68.2,
+   "load_kg": 65.7,
+   "load_litres": 548.0,
+   "late_parcels": [],
+   "arrivals_min": {
+    "44": 2.8,
+    "43": 8.9,
+    "51": 15.3,
+    "58": 25.5,
+    "48": 36.4,
+    "40": 42.8,
+    "33": 52.1
+   },
+   "load_sequence": [
+    {
+     "parcel": "P028",
+     "stop": 33,
+     "litres": 16.1
+    },
+    {
+     "parcel": "P007",
+     "stop": 40,
+     "litres": 54.9
+    },
+    {
+     "parcel": "P032",
+     "stop": 48,
+     "litres": 71.2
+    },
+    {
+     "parcel": "P018",
+     "stop": 58,
+     "litres": 78.1
+    },
+    {
+     "parcel": "P017",
+     "stop": 51,
+     "litres": 56.4
+    },
+    {
+     "parcel": "P005",
+     "stop": 51,
+     "litres": 52.8
+    },
+    {
+     "parcel": "P003",
+     "stop": 51,
+     "litres": 77.8
+    },
+    {
+     "parcel": "P002",
+     "stop": 43,
+     "litres": 50.2
+    },
+    {
+     "parcel": "P030",
+     "stop": 44,
+     "litres": 43.5
+    },
+    {
+     "parcel": "P021",
+     "stop": 44,
+     "litres": 11.8
+    },
+    {
+     "parcel": "P027",
+     "stop": 44,
+     "litres": 35.2
+    }
+   ],
+   "parcels": [
+    "P030",
+    "P027",
+    "P021",
+    "P017",
+    "P003",
+    "P005",
+    "P018",
+    "P002",
+    "P032",
+    "P007",
+    "P028"
+   ]
+  }
+ ],
+ "deferred": [],
+ "rejected": []
+}

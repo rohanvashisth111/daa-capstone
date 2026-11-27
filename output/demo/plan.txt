@@ -1,0 +1,27 @@
+==================================================================
+ COURIER PLAN
+==================================================================
+ Parcels: 40 total | 40 planned | 0 deferred | 0 rejected
+ Fleet sizing: FFD needs 3 vehicle(s) (lower bound 3); 3 dispatched
+ Knapsack selection: not needed (all fit)
+ Total distance: 80.5 km (dispatch-order baseline 187.8 km, saving 57.1%)
+ On-time parcels: 40/40 | planning time 0.04s
+
+-- VAN-1  [mst_2opt]  16 parcels, 15 stops
+   load 97.5/120 kg (81%), 612/800 L (76%)
+   route 32.5 km (baseline 82.7), 125 min, late parcels: 0
+   DEPOT -> Block-43 -> Block-33 -> Block-34 -> Block-23 -> Block-14 -> Block-15 -> Block-04 -> Block-03 -> Block-12 -> Block-11 -> Block-21 -> Block-10 -> Block-30 -> Block-31 -> Block-42 -> DEPOT
+   load order (first in = deepest): P026@Block-42, P024@Block-31, P008@Block-30, P031@Block-10, P023@Block-21, P019@Block-11, P040@Block-11, P004@Block-12, P036@Block-03, P006@Block-04, P022@Block-15, P001@Block-14, P033@Block-23, P034@Block-34, P011@Block-33, P020@Block-43
+
+-- VAN-2  [held_karp]  13 parcels, 12 stops
+   load 85.2/120 kg (71%), 646/800 L (81%)
+   route 28.0 km (baseline 77.4), 104 min, late parcels: 0
+   DEPOT -> Block-35 -> Block-26 -> Block-17 -> Block-07 -> Block-27 -> Block-57 -> Block-67 -> Block-77 -> Block-76 -> Block-75 -> Block-55 -> Block-54 -> DEPOT
+   load order (first in = deepest): P014@Block-54, P038@Block-55, P035@Block-75, P037@Block-76, P039@Block-77, P013@Block-67, P012@Block-57, P010@Block-27, P016@Block-07, P029@Block-07, P025@Block-17, P015@Block-26, P009@Block-35
+
+-- VAN-3  [nearest_neighbor]  11 parcels, 7 stops
+   load 65.7/120 kg (55%), 548/800 L (68%)
+   route 20.1 km (baseline 27.8), 68 min, late parcels: 0
+   DEPOT -> Block-54 -> Block-53 -> Block-63 -> Block-72 -> Block-60 -> Block-50 -> Block-41 -> DEPOT
+   load order (first in = deepest): P028@Block-41, P007@Block-50, P032@Block-60, P018@Block-72, P017@Block-63, P005@Block-63, P003@Block-63, P002@Block-53, P030@Block-54, P021@Block-54, P027@Block-54
+
